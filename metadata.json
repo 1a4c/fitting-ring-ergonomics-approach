@@ -1,0 +1,6 @@
+{
+  "name": "光差人因健康環 · 數位雙生模擬工作台",
+  "description": "結合三軸磁場向量與 IMU 耦合、Centripetal Catmull–Rom 樣條插值、動態效用函數最佳化及硬體電源經濟模型的穿戴式健康環數位雙生分析平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
